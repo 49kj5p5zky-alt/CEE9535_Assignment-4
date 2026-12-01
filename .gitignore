@@ -9,3 +9,4 @@ __pycache__/
 renv/library/
 .env
 .cdsapirc
+/A4_starter_notebook.ipynb
