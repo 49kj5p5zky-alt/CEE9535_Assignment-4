@@ -1,0 +1,21 @@
+,Value
+Common years,11.0
+First year,1991.0
+Last year,2001.0
+Mean ECCC (mm),48.8818
+Mean Daymet (mm),46.1191
+Bias (mm),-2.7627
+Lower 95% CI (mm),-8.2192
+Upper 95% CI (mm),1.5222
+Ratio of means,0.9435
+Pearson correlation,0.9001
+Spearman correlation,0.9545
+RMSE (mm),8.7622
+Gumbel 10-year ECCC (mm),74.9571
+Gumbel 10-year Daymet (mm),70.2113
+MK Z ECCC,0.0
+MK Z Daymet,0.1557
+MK p-value ECCC,1.0
+MK p-value Daymet,0.8763
+Sen slope ECCC (mm/year),-0.68
+Sen slope Daymet (mm/year),0.45
